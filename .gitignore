@@ -1,0 +1,43 @@
+# colcon outputs & caches
+/build/
+/install/
+/log/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+*~
+
+# Credentials / local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+.netrc
+.npmrc
+
+# Generated execution data (datasets and reviewed summaries only)
+/data/inspection_*.jsonl
+/data/inspection_*.log
+/data/inspection_evaluation/
+/data/.inspection_task.lock
+/data/rosbag/*
+!/data/rosbag/inspection_qos.yaml
+*.mcap
+*.db3
+*.bag
+*.log
+*.mp4
+*.zip
+*.tar.gz
+
+# Local-only review/backup files
+MANIFEST.json
+SHA256SUMS.txt

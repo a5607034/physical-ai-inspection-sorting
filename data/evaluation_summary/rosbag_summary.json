@@ -1,0 +1,14 @@
+{
+  "provenance": "2026-12-31 ros2 bag info recorded console output; bag itself kept private",
+  "storage_id": "mcap",
+  "duration_s": 92.342694771,
+  "messages": 11134,
+  "topic_counts": {
+    "/inspection/request": 1,
+    "/inspection/decision": 1,
+    "/joint_states": 9212,
+    "/monitored_planning_scene": 258,
+    "/tf": 1661,
+    "/tf_static": 1
+  }
+}

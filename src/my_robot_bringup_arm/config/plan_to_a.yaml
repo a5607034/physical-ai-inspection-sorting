@@ -1,0 +1,44 @@
+# moveit_msgs/srv/GetMotionPlan のリクエスト。現在状態から姿勢Aへ計画のみ。
+# 開始関節角度は固定せず、move_group が監視する状態を使用する。
+# 許容差と速度・加速度の係数、計画時間、試行回数は初回テスト用の提案値。
+motion_plan_request:
+  group_name: arm
+  start_state:
+    is_diff: true
+  num_planning_attempts: 3
+  allowed_planning_time: 5.0
+  max_velocity_scaling_factor: 0.1
+  max_acceleration_scaling_factor: 0.1
+  goal_constraints:
+    - name: "pose_a"
+      joint_constraints:
+        - joint_name: joint1
+          position: 1.1705079829711933
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0
+        - joint_name: joint2
+          position: 1.1686145860609134
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0
+        - joint_name: joint3
+          position: 0.9171618805516976
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0
+        - joint_name: joint4
+          position: 0.7618658095062244
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0
+        - joint_name: joint5
+          position: 0.17649944162061437
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0
+        - joint_name: joint6
+          position: -0.000010549111384898424
+          tolerance_above: 0.005
+          tolerance_below: 0.005
+          weight: 1.0

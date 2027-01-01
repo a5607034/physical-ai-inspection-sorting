@@ -1,0 +1,79 @@
+scene:
+  is_diff: true
+  robot_state:
+    is_diff: true
+
+  world:
+    collision_objects:
+
+      - id: work_table
+        header: {frame_id: base_link}
+        pose:
+          position: {x: 0.45, y: 1.00, z: 0.16}
+          orientation: {w: 1.0}
+        primitives:
+          - type: 1
+            dimensions: [0.80, 0.60, 0.08]
+        primitive_poses:
+          - orientation: {w: 1.0}
+        operation: 0
+
+      - id: part_01
+        header: {frame_id: base_link}
+        pose:
+          position: {x: 0.23, y: 1.00, z: 0.23}
+          orientation: {w: 1.0}
+        primitives:
+          - type: 3
+            dimensions: [0.06, 0.04]
+        primitive_poses:
+          - orientation: {w: 1.0}
+        operation: 0
+
+      - id: inspection_fixture
+        header: {frame_id: base_link}
+        pose:
+          position: {x: 0.45, y: 1.00, z: 0.215}
+          orientation: {w: 1.0}
+        primitives:
+          - type: 1
+            dimensions: [0.16, 0.14, 0.03]
+        primitive_poses:
+          - orientation: {w: 1.0}
+        operation: 0
+
+      - id: pass_tray
+        header: {frame_id: base_link}
+        pose:
+          position: {x: 0.67, y: 0.84, z: 0.21}
+          orientation: {w: 1.0}
+        primitives:
+          - type: 1
+            dimensions: [0.16, 0.16, 0.02]
+        primitive_poses:
+          - orientation: {w: 1.0}
+        operation: 0
+
+      - id: review_tray
+        header: {frame_id: base_link}
+        pose:
+          position: {x: 0.23, y: 0.84, z: 0.21}
+          orientation: {w: 1.0}
+        primitives:
+          - type: 1
+            dimensions: [0.16, 0.16, 0.02]
+        primitive_poses:
+          - orientation: {w: 1.0}
+        operation: 0
+
+  object_colors:
+    - id: work_table
+      color: {r: 0.6, g: 0.6, b: 0.6, a: 1.0}
+    - id: part_01
+      color: {r: 0.8, g: 0.8, b: 0.8, a: 1.0}
+    - id: inspection_fixture
+      color: {r: 0.1, g: 0.3, b: 0.9, a: 1.0}
+    - id: pass_tray
+      color: {r: 0.1, g: 0.8, b: 0.2, a: 1.0}
+    - id: review_tray
+      color: {r: 0.9, g: 0.1, b: 0.1, a: 1.0}

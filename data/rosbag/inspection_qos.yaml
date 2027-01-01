@@ -1,0 +1,11 @@
+/inspection/request:
+  reliability: reliable
+  durability: volatile
+  history: keep_last
+  depth: 10
+
+/inspection/decision:
+  reliability: reliable
+  durability: volatile
+  history: keep_last
+  depth: 10

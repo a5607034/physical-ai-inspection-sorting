@@ -1,0 +1,22 @@
+# Step 2 用の ROS 2 パラメータ案。将来のノード名は arm_pose_test と仮定。
+# 単位は rad。元の /joint_states を関節名で照合し、グリッパーは除外した。
+# 姿勢 A と B は目標値の候補。開始状態は各回に MoveIt から取得する。
+# このファイル単体でロボットは動かない。
+arm_pose_test:
+  ros__parameters:
+    planning_group: "arm"
+    joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+    pose_a:
+      - 1.1705079829711933  # joint1
+      - 1.1686145860609134  # joint2
+      - 0.9171618805516976  # joint3
+      - 0.7618658095062244  # joint4
+      - 0.17649944162061437  # joint5
+      - -0.000010549111384898424  # joint6
+    pose_b:
+      - -1.5420425134240647  # joint1
+      - 1.5827979534827639  # joint2
+      - 0.5030871383272577  # joint3
+      - -0.27872296982137484  # joint4
+      - 1.3284432394250762  # joint5
+      - -1.76592266573417  # joint6

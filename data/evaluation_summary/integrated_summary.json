@@ -1,0 +1,167 @@
+{
+  "input_files": 18,
+  "complete_unique_runs": 18,
+  "sort_execution_attempts": 10,
+  "unlabeled_sort_attempts": 0,
+  "preview_runs": 1,
+  "reset_success": {
+    "numerator": 7,
+    "denominator": 7,
+    "rate": 1.0
+  },
+  "by_gold_state": {
+    "C": {
+      "expected_target": "pass_tray",
+      "attempts": 3,
+      "end_to_end_success": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 3
+      },
+      "ai_validated_correct": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "ai_elapsed_s": {
+        "n": 3,
+        "mean": 1.8833316666666666,
+        "median": 1.922334,
+        "max": 2.04999
+      },
+      "task_elapsed_s": {
+        "n": 3,
+        "mean": 63.51177,
+        "median": 62.902972,
+        "max": 67.35213
+      },
+      "run_elapsed_s": {
+        "n": 3,
+        "mean": 67.41255033333333,
+        "median": 66.292924,
+        "max": 71.191185
+      },
+      "final_part_xy_error_mm": {
+        "n": 3,
+        "mean": 0.2183542787484922,
+        "median": 0.21835473700194596,
+        "max": 0.2183769598009914
+      }
+    },
+    "R": {
+      "expected_target": "review_tray",
+      "attempts": 3,
+      "end_to_end_success": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 3
+      },
+      "ai_validated_correct": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "ai_elapsed_s": {
+        "n": 3,
+        "mean": 1.832871,
+        "median": 1.778253,
+        "max": 2.104266
+      },
+      "task_elapsed_s": {
+        "n": 3,
+        "mean": 78.681221,
+        "median": 79.168821,
+        "max": 80.238072
+      },
+      "run_elapsed_s": {
+        "n": 3,
+        "mean": 81.92604233333333,
+        "median": 82.720326,
+        "max": 83.399166
+      },
+      "final_part_xy_error_mm": {
+        "n": 3,
+        "mean": 0.21835673543157957,
+        "median": 0.218349398907875,
+        "max": 0.2183952373175495
+      }
+    },
+    "U": {
+      "expected_target": null,
+      "attempts": 4,
+      "end_to_end_success": {
+        "numerator": 3,
+        "denominator": 4,
+        "rate": 0.75
+      },
+      "status_counts": {
+        "ERROR": 1,
+        "HOLD": 3
+      },
+      "ai_validated_correct": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "ai_elapsed_s": {
+        "n": 3,
+        "mean": 1.7230176666666668,
+        "median": 1.866892,
+        "max": 2.033414
+      },
+      "task_elapsed_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "max": null
+      },
+      "run_elapsed_s": {
+        "n": 3,
+        "mean": 3.5726560000000003,
+        "median": 3.837597,
+        "max": 4.428656
+      },
+      "final_part_xy_error_mm": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "max": null
+      }
+    }
+  },
+  "labeled_end_to_end_success": {
+    "numerator": 9,
+    "denominator": 10,
+    "rate": 0.9
+  },
+  "sort_cartesian_stage_success_logged": {
+    "numerator": 42,
+    "denominator": 42,
+    "rate": 1.0
+  },
+  "sort_cartesian_planning_wall_s": {
+    "n": 42,
+    "mean": 0.010166666666666666,
+    "median": 0.007,
+    "max": 0.075
+  },
+  "sort_commanded_tcp_endpoint_error_mm": {
+    "n": 42,
+    "mean": 0.0008571428571428572,
+    "median": 0.0,
+    "max": 0.006
+  },
+  "error_runs": 1,
+  "errors_with_no_motion_logged": 1,
+  "gold_hold_with_motion_requested": 0,
+  "gold_hold_without_motion_confirmation": 0,
+  "labeled_wrong_motion_destination": 0,
+  "provenance": "2026-12-31 frozen summary.json; selected aggregate fields only",
+  "scope": "Mock Hardware and Planning Scene, no real physical measurement."
+}

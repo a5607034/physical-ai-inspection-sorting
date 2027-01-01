@@ -1,0 +1,40 @@
+{
+  "provenance": "2026-12-31 evaluation console output; sanitized predictions rechecked if available",
+  "test_cases": 48,
+  "model": "gpt-6-luna",
+  "prompt_version": "573decb6f44b",
+  "predictions_available": true,
+  "metrics": {
+    "llm": {
+      "correct": 48,
+      "errors": 0,
+      "false_pass": 0,
+      "unnecessary_hold": 0,
+      "unsafe_route_on_gold_hold": 0,
+      "median_elapsed_s": 1.142878,
+      "confusion": {
+        "C->C": 27,
+        "R->R": 17,
+        "U->U": 4
+      },
+      "accuracy": 1.0
+    },
+    "rule": {
+      "correct": 36,
+      "errors": 0,
+      "false_pass": 1,
+      "unnecessary_hold": 11,
+      "unsafe_route_on_gold_hold": 0,
+      "median_elapsed_s": 3e-05,
+      "confusion": {
+        "C->C": 21,
+        "C->U": 6,
+        "R->C": 1,
+        "R->R": 11,
+        "R->U": 5,
+        "U->U": 4
+      },
+      "accuracy": 0.75
+    }
+  }
+}
